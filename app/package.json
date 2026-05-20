@@ -1,0 +1,15 @@
+{
+  "name": "cloud-native-devops-portfolio-api",
+  "version": "1.0.0",
+  "description": "Simple task API for a DevOps and Cloud Engineer portfolio project.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}
